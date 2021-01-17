@@ -34,6 +34,11 @@ Agregar autocompletado básico para el editor.
 ## Mejoras
 ### Nueva GUI
 
+### Configuraciones
+Nueva implementación para manejar las configuraciones. Separar las configuraciones del usuario y de la aplicación.
+- Ej. de configuraciones del usuario (dark mode, autocompletado, tipo de letra)
+- Ej. de configuraciones de la aplicación (fullscreen, tamaño de la ventana, archivos recientes)
+
 ## Core
 ### Refactor Parser
 
